@@ -2,7 +2,7 @@
 
 **`Developer`**
 
-Me chamo Luiz Paschoa, tenho 25 anos e moro em Santa Catarina. Atualmente, curso Análise e Desenvolvimento de Sistemas na Aupex. Sou apaixonado por tecnologia, especialmente pelo universo da programação em Python. Estou sempre buscando aprender mais e evoluir, conciliando os estudos com desafios pessoais e profissionais.
+Me chamo Luiz Paschoa, tenho 27 anos e moro em Santa Catarina. Atualmente, curso Análise e Desenvolvimento de Sistemas na Aupex. Sou apaixonado por tecnologia, especialmente pelo universo da programação em Python. Estou sempre buscando aprender mais e evoluir, conciliando os estudos com desafios pessoais e profissionais.
 
 Aqui no GitHub compartilho meus projetos, aprendizados e ideias — tudo com muito esforço e dedicação. Também falo sobre minha rotina com tecnologia e vida pessoal no meu instagram "[Luiz Paschoa](https://www.instagram.com/tokyoexe_/)"
 
